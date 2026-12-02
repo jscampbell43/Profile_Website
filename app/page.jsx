@@ -48,7 +48,9 @@ export default function HomePage() {
               <li>Java</li>
               <li>Python</li>
               <li>JavaScript</li>
+              <li>TypeScript</li>
               <li>SQL</li>
+              <li>Cypher</li>
               <li>Bash (Linux)</li>
             </ul>
           </div>
@@ -57,8 +59,13 @@ export default function HomePage() {
             <ul style={styles.skillList}>
               <li>React</li>
               <li>Next.js</li>
+              <li>Vite</li>
+              <li>React Router</li>
+              <li>Axios</li>
               <li>HTML</li>
               <li>CSS</li>
+              <li>Tailwind CSS</li>
+              <li>GSAP</li>
               <li>Bootstrap</li>
               <li>jQuery</li>
               <li>Android (XML)</li>
@@ -71,14 +78,24 @@ export default function HomePage() {
               <li>Django</li>
               <li>Express</li>
               <li>Supabase</li>
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
             </ul>
           </div>
           <div style={styles.skillCategory}>
             <h3 style={styles.skillTitle}>Databases & Tools</h3>
             <ul style={styles.skillList}>
               <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>SQLite</li>
+              <li>Neo4j</li>
               <li>Quick (Automation)</li>
               <li>Git</li>
+              <li>GitHub</li>
+              <li>Docker</li>
+              <li>Maven</li>
+              <li>Vercel</li>
+              <li>Render</li>
             </ul>
           </div>
         </div>
