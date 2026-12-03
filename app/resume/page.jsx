@@ -46,53 +46,56 @@ export default function ResumePage() {
         </div>
       </section>
 
-      {/* Education Section */}
-      <section style={styles.section}>
-        <h2 style={styles.sectionTitle}>Education</h2>
-        
-        <div style={styles.educationItem}>
-          <h3 style={styles.degree}>B.S. Computer Science - Concentration: Software Engineering</h3>
-          <p style={styles.school}>CSUMB | Seaside, CA</p>
-          <p style={styles.date}>May 2022</p>
-        </div>
-
-        <div style={styles.educationItem}>
-          <h3 style={styles.degree}>Associate in Science in Computer Science</h3>
-          <p style={styles.school}>Cabrillo College | Soquel, CA</p>
-          <p style={styles.date}>May 2020</p>
-        </div>
-      </section>
 
       {/* Projects Section */}
       <section style={styles.section}>
         <h2 style={styles.sectionTitle}>Projects</h2>
         
+        
         <div style={styles.experienceItem}>
-          <h3 style={styles.jobTitle}>Backend Developer Capstone Project: SportsWZRD Website</h3>
+          <h3 style={styles.jobTitle}>Full-Stack Developer: Six Degrees Graph-Based Web Application</h3>
           <ul style={styles.bulletPoints}>
-            <li>Added a game weekly schedule grid feature to the existing website to allow users to navigate games per week throughout the season</li>
+            <li>Created React/Next.js frontend to search for and visualize degrees of separation between actors</li>
+            <li>Constructed Neo4j graph database with Cypher shortest path algorithms seeded from TMDB API</li>
+            <li>Added GSAP animations for more visually interesting display of results, designed to be responsive on both Mobile and Desktop</li>
+          </ul>
+        </div>
+
+        <div style={styles.experienceItem}>
+          <h3 style={styles.jobTitle}>Full-Stack Developer: Wishlist React, Spring Boot, PostgreSQL Web Application</h3>
+          <ul style={styles.bulletPoints}>
+            <li>Built a full-stack app with React 19 frontend and Java 21 Spring Boot REST API, using PostgreSQL through JPA/Hibernate</li>
+            <li>Included session-based login with BCrypt password hashing and per-user ownership checks to partition database</li>
+            <li>Deployed and run with React on Vercel, Docker container on Render, and Neon Postgres</li>
+          </ul>
+        </div>
+
+        <div style={styles.experienceItem}>
+          <h3 style={styles.jobTitle}>Backend Developer: CSUMB Capstone Project - SportsWZRD Website</h3>
+          <ul style={styles.bulletPoints}>
+            <li>Added a game weekly schedule grid feature to existing website to allow users to navigate games per week throughout the season</li>
             <li>Implemented database access logic functionality using Python and Django QuerySets (MySQL) to reduce page load time</li>
           </ul>
         </div>
-
-        <div style={styles.experienceItem}>
-          <h3 style={styles.jobTitle}>Frontend Developer 3D Printing Job Request/Response Android Mobile Device Application</h3>
-          <ul style={styles.bulletPoints}>
-            <li>Created Android activities for login, registering, and creating/viewing/searching projects</li>
-            <li>Created API interfaces in Java to query backend database for user and project information</li>
-            <li>Created drawable files for activities using XML for displaying activities in the Android application</li>
-          </ul>
-        </div>
-
-        <div style={styles.experienceItem}>
-          <h3 style={styles.jobTitle}>Frontend Developer Hotel and Resort Website</h3>
-          <ul style={styles.bulletPoints}>
-            <li>Implemented random image generator code logic for events page using JavaScript and jQuery</li>
-            <li>Designed look and feel of overall website and individual pages using CSS and Bootstrap</li>
-            <li>Created routes for individual website pages using JavaScript</li>
-          </ul>
-        </div>
       </section>
+
+      {/* Education Section */}
+       <section style={styles.section}>
+        <h2 style={styles.sectionTitle}>Education</h2>
+        
+          <div style={styles.educationItem}>
+            <h3 style={styles.degree}>B.S. Computer Science - Concentration: Software Engineering</h3>
+            <p style={styles.school}>CSUMB | Seaside, CA</p>
+            <p style={styles.date}>May 2022</p>
+          </div>
+
+          <div style={styles.educationItem}>
+            <h3 style={styles.degree}>Associate in Science in Computer Science</h3>
+            <p style={styles.school}>Cabrillo College | Soquel, CA</p>
+            <p style={styles.date}>May 2020</p>
+          </div>
+
+       </section>
 
       {/* Awards Section */}
       <section style={styles.section}>
