@@ -11,8 +11,8 @@ export default function ProjectsPage() {
         { part: 'API docs', technologies: 'Not Applicable (uses Next.js server components instead of REST API)' },
         { part: 'Build and deploy', technologies: 'pnpm (package manager), Next.js 16.3.0 with Turbopack, Git, runs locally with `pnpm dev`, can be built with `pnpm build` for production' },
       ],
-      githubLink: 'https://github.com/jscampbell43',
-      liveLink: '#',
+      githubLink: 'https://github.com/jscampbell43/six-degrees-app',
+      liveLink: 'https://six-degrees-app.vercel.app/',
     },
     {
       title: 'Wishlist App',
@@ -25,8 +25,8 @@ export default function ProjectsPage() {
         { part: 'API docs', technologies: 'SpringDoc OpenAPI (Swagger UI)' },
         { part: 'Build and deploy', technologies: 'Maven, Docker, GitHub (pushes to `main` redeploy automatically), Vercel for the frontend, Render for the backend' },
       ],
-      githubLink: 'https://github.com/jscampbell43',
-      liveLink: '#',
+      githubLink: 'https://github.com/jscampbell43/wishlist-app',
+      liveLink: 'https://wishlist-app-xi-tan.vercel.app/',
     },
   ];
 

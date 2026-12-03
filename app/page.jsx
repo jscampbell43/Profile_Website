@@ -6,8 +6,8 @@ export default function HomePage() {
       {/* Hero Section */}
       <section style={styles.hero}>
         <div style={styles.heroContent}>
-          <div style={styles.photoPlaceholder}>
-            <span style={styles.photoText}>Personal Photo</span>
+          <div>
+            <img style={styles.photoPlaceholder} src="/ProfilePic.png" />
           </div>
           <div style={styles.heroText}>
             <h1 style={styles.name}>James Campbell</h1>
@@ -126,11 +126,8 @@ const styles = {
   photoPlaceholder: {
     width: '200px',
     height: '200px',
-    backgroundColor: '#e0e0e0',
     borderRadius: '50%',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
+    objectFit: 'cover',
     border: '3px solid #0070f3',
   },
   photoText: {
