@@ -7,7 +7,7 @@ export default function HomePage() {
       <section style={styles.hero}>
         <div style={styles.heroContent}>
           <div>
-            <img style={styles.photoPlaceholder} src="/ProfilePic.png" />
+            <img style={styles.photoPlaceholder} src="/ProfilePic_small.png" />
           </div>
           <div style={styles.heroText}>
             <h1 style={styles.name}>James Campbell</h1>

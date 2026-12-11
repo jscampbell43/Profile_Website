@@ -14,7 +14,9 @@ export default function Navigation() {
   ];
 
   return (
+    <div>
     <nav style={styles.nav}>
+      <img style={styles.iconImage} src="/J_transparent_small.png" />
       {navItems.map((item) => (
         <Link
           key={item.href}
@@ -28,10 +30,15 @@ export default function Navigation() {
         </Link>
       ))}
     </nav>
+    </div>
   );
 }
 
 const styles = {
+  iconImage:{
+    width: '35px',
+    height: '35px',
+  },
   nav: {
     display: 'flex',
     gap: '20px',
