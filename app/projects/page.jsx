@@ -69,10 +69,10 @@ export default function ProjectsPage() {
                 ))}
               </div>
               <div style={styles.projectLinks}>
-                <a href={project.githubLink} style={styles.linkButton}>
+                <a href={project.githubLink} style={styles.linkButton} target="_blank" rel="noopener noreferrer">
                   GitHub
                 </a>
-                <a href={project.liveLink} style={styles.linkButton}>
+                <a href={project.liveLink} style={styles.linkButton} target="_blank" rel="noopener noreferrer">
                   Live Demo
                 </a>
               </div>
