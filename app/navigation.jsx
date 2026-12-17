@@ -14,9 +14,9 @@ export default function Navigation() {
   ];
 
   return (
-    <div>
+    <div style = {styles.container}>
+    <img style={styles.iconImage} src="/JC_transparent.png" />
     <nav style={styles.nav}>
-      <img style={styles.iconImage} src="/J_transparent_small.png" />
       {navItems.map((item) => (
         <Link
           key={item.href}
@@ -35,27 +35,41 @@ export default function Navigation() {
 }
 
 const styles = {
+  container:{
+    display: 'flex',
+    alignItems: 'center',
+    gap: '15px',
+    maxWidth: '1200px',
+    margin: '0 auto',
+    padding: '20px 20px',
+    backgroundColor: '#161822',
+  },
   iconImage:{
-    width: '35px',
-    height: '35px',
+    width: '75px',
+    height: '75px',
+    objectFit: "cover",
   },
   nav: {
     display: 'flex',
+    flex: 1,
     gap: '20px',
-    padding: '20px',
-    backgroundColor: '#f5f5f5',
-    borderBottom: '1px solid #ddd',
+    textAlign: 'center',
+    padding: '20px 20px',
+    backgroundColor: '#272B3B',
+    borderRadius: '8px',
+    borderBottom: '1px solid #1FFF93',
     justifyContent: 'center',
+    alignItems: 'center',
   },
   navLink: {
     textDecoration: 'none',
-    color: '#333',
+    color: '#E0E2EB',
     padding: '8px 16px',
     borderRadius: '4px',
     fontWeight: '500',
   },
   activeLink: {
-    backgroundColor: '#0070f3',
+    backgroundColor: '#3A6C82',
     color: 'white',
   },
 };
